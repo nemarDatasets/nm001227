@@ -1,0 +1,72 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Gabriella Tamburro": {},
+    "dbsphd@gmail.com": {},
+    "silvia.comani@fastwebnet.it": {},
+    "jens.haueisen@tu-ilmenau.de": {},
+    "patrique.fiedler@tu-ilmenau.de": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.5537323.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.6084/m9.figshare.5537323",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001227",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001227",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Eye Movement Artifact Dry EEG Datasets",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "431 MB (19 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "Dry-electrode EEG recordings from 9 participants containing eye movement artifacts, originally released to train and test a support vector machine (SVM) classifier for artifact detection. The data are raw, unprocessed EEGLAB structures with channel locations, recorded at 1024 Hz and converted to BIDS in BrainVision format. The dataset supports research on ocular artifact identification in dry EEG.",
+  "methods_description": "Original EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision files (float32) without filtering, resampling, or re-referencing. Sampling rate is 1024 Hz and channel names come from EEG.chanlocs.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "eye movement artifacts"
+    },
+    {
+      "term": "artifact detection"
+    },
+    {
+      "term": "support vector machine"
+    }
+  ],
+  "source_hash": "092146d0ef7a91639287a0c96229ab6cd2175984eb902d21f4bbc97be5904cc4"
+}
