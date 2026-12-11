@@ -1,33 +1,20 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "Eye Movement Artifact Dry EEG Datasets",
-  "description": "This dataset provides dry-electrode EEG recordings from 9 participants containing eye movement artifacts. The recordings were used to train and test a support vector machine classifier for identifying physiological artifacts. Data are provided as raw, unprocessed EEG at 1024 Hz and were converted from EEGLAB structures to BIDS-EEG format.",
-  "methods_description": "Raw EEG was recorded with dry electrodes at 1024 Hz. The data were originally stored as EEGLAB EEG structures (.mat) with channel locations and were converted to BrainVision format in BIDS without filtering, resampling or re-referencing.",
+  "description": "Dry-electrode EEG recordings from 9 participants containing eye movement artifacts, originally released to train and test an SVM classifier for physiological artifact detection. The data were recorded at 1024 Hz and are provided as raw, unprocessed signals with channel locations. This BIDS version repackages the original EEGLAB .mat structures as BrainVision files.",
+  "methods_description": "Raw dry-electrode EEG was recorded at 1024 Hz from 9 participants performing eye movements. The original EEGLAB structures (data, srate, chanlocs) were converted to BrainVision format (float32, microvolts) with no filtering, resampling or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Gabriella Tamburro",
-    "David B. Stone",
-    "Silvia Comani",
-    "Jens Haueisen",
-    "Patrique Fiedler"
-  ],
   "keywords": [
     {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Artifacts",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Eye Movements",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "dry EEG"
+      "term": "dry electrodes"
     },
     {
       "term": "eye movement artifacts"
@@ -36,13 +23,10 @@
       "term": "artifact removal"
     },
     {
-      "term": "SVM classification"
+      "term": "SVM classifier"
     },
     {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "physiological artifacts"
+      "term": "ICA"
     }
   ],
   "related_identifiers": [
@@ -69,7 +53,7 @@
     {
       "identifier": "10.7717/peerj.4380",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -90,5 +74,12 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b99867a98731df73ae30a0565dec0bf2c640dd75f6578633581c0acbf11a3bc8"
+  "authors": {
+    "Gabriella Tamburro": {},
+    "David B. Stone": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
+  },
+  "source_hash": "f1a5ff8c908f17c10ab546f2fd935a90da2129a5829334e53396a4a0a739aae0"
 }
