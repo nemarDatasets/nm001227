@@ -1,13 +1,53 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "Eye Movement Artifact Dry EEG Datasets",
+  "description": "This dataset provides dry-electrode EEG recordings from 9 participants containing eye movement artifacts. The recordings were used to train and test a support vector machine classifier for identifying physiological artifacts. Data are provided as raw, unprocessed EEG at 1024 Hz and were converted from EEGLAB structures to BIDS-EEG format.",
+  "methods_description": "Raw EEG was recorded with dry electrodes at 1024 Hz. The data were originally stored as EEGLAB EEG structures (.mat) with channel locations and were converted to BrainVision format in BIDS without filtering, resampling or re-referencing.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gabriella Tamburro": {},
     "dbsphd@gmail.com": {},
     "silvia.comani@fastwebnet.it": {},
     "jens.haueisen@tu-ilmenau.de": {},
-    "patrique.fiedler@tu-ilmenau.de": {}
+    "patrique.fiedler@tu-ilmenau.de": {},
+    "Silvia Comani": {},
+    "Jens Haueisen": {},
+    "Patrique Fiedler": {}
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Artifacts",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Eye Movements",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "dry EEG"
+    },
+    {
+      "term": "eye movement artifacts"
+    },
+    {
+      "term": "artifact removal"
+    },
+    {
+      "term": "SVM classification"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "physiological artifacts"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.5537323.v1",
@@ -17,7 +57,7 @@
     {
       "identifier": "10.6084/m9.figshare.5537323",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001227",
@@ -28,45 +68,30 @@
       "identifier": "https://nemar.org/dataset/nm001227",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.7717/peerj.4380",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
-  "title": "Eye Movement Artifact Dry EEG Datasets",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "431 MB (19 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "Dry-electrode EEG recordings from 9 participants containing eye movement artifacts, originally released to train and test a support vector machine (SVM) classifier for artifact detection. The data are raw, unprocessed EEGLAB structures with channel locations, recorded at 1024 Hz and converted to BIDS in BrainVision format. The dataset supports research on ocular artifact identification in dry EEG.",
-  "methods_description": "Original EEGLAB .mat structures (data, srate, chanlocs, event) were converted to BrainVision files (float32) without filtering, resampling, or re-referencing. Sampling rate is 1024 Hz and channel names come from EEG.chanlocs.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "dry electrodes"
-    },
-    {
-      "term": "eye movement artifacts"
-    },
-    {
-      "term": "artifact detection"
-    },
-    {
-      "term": "support vector machine"
-    }
-  ],
-  "source_hash": "092146d0ef7a91639287a0c96229ab6cd2175984eb902d21f4bbc97be5904cc4"
+  "source_hash": "b99867a98731df73ae30a0565dec0bf2c640dd75f6578633581c0acbf11a3bc8"
 }
